@@ -8,14 +8,14 @@ Please follow the steps listed below.
 * Under the `In Progress` column, select `Add Item`
 * Give the issue a proper name following the convention `<Jira Ticket> <Name>` (e.g., VPADSS-168 Implement New Feature)
 * Click on the new created issue
-* Click on `Convert to an issue` and select the `vg-ds-utils` GitHub repository
+* Click on `Convert to an issue` and select the `<repo-name>` GitHub repository
 * Fill the following fields:
   * Description
     * Feature Description (As a ..., I want do ..., In order to ...)
     * Changelog (list of changes)
   * Assignees
   * Labels
-  * Milestones (Choose the topic more related to your feature. If not present, contact the repository admin to create a new milestone. Otherwise select `General Utils`)
+  * Milestones (Choose the topic more related to your feature. If not present, contact the repository admin to create a new milestone.)
   * Priority
   * Size
 * Click on `Open in a new tab`
@@ -85,7 +85,7 @@ def test_general_utils_dummy_function(input_status: str,
 * Ensure to fill the comment below as in the example below:
 ```md
 # Description
-The PR resolves https://github.com/deliveryhero/vg-ds-utils/issues/1 issue, which is related to implement contributing guidelines for this repository.
+The PR resolves <#issue_number> issue, which is related to implement contributing guidelines for this repository.
 
 # Changelog
 - Poetry init
